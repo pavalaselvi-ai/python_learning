@@ -1,0 +1,12 @@
+name=input('Enter your name:')
+age=int(input('Enter your age:'))
+degree=input('Enter your degree:')
+batch=input("Enter your batch:")
+college=input('Enter your college name:')
+
+print("-----YOUR DETAILS----")
+print('Name:',name)
+print('Age:',age)
+print('Degree:',degree)
+print('Batch:',batch)
+print('College:',college)
